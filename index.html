@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Global Trader | Biomass Pellets & Agro Exporter</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f5; color: #333; line-height: 1.6; }
+        
+        /* Header & Navigation */
+        header { background: #143628; color: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+        .logo { font-size: 24px; font-weight: bold; letter-spacing: 1px; color: #d8f3dc; }
+        .logo span { color: #ffb703; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #ffb703; }
+
+        /* Hero Section - Mascot Friendly Layout */
+        .hero { 
+            background: linear-gradient(90deg, rgba(15, 45, 32, 0.92) 0%, rgba(15, 45, 32, 0.55) 55%, rgba(15, 45, 32, 0.35) 100%), url('hero-bg.png') right center/cover no-repeat; 
+            color: #fff; 
+            padding: 100px 5%; 
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+        }
+        .hero-content { max-width: 600px; text-align: left; }
+        .hero h1 { font-size: 38px; margin-bottom: 15px; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+        .hero p { font-size: 17px; margin-bottom: 25px; color: #f1f5f9; text-shadow: 0 1px 5px rgba(0,0,0,0.6); }
+        .btn-main { background: #ffb703; color: #1b4332; padding: 14px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; display: inline-block; transition: 0.3s; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+        .btn-main:hover { background: #fb8500; color: #fff; transform: translateY(-2px); }
+
+        /* Trust Bar */
+        .trust-bar { background: #2d6a4f; color: #fff; display: flex; justify-content: space-around; flex-wrap: wrap; padding: 15px 5%; text-align: center; font-size: 15px; }
+        .trust-item { margin: 5px 15px; font-weight: 600; }
+
+        /* Container & Section Titles */
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .section-title { text-align: center; margin-bottom: 30px; }
+        .section-title h2 { font-size: 32px; color: #1b4332; margin-bottom: 8px; }
+        .section-title p { color: #555; }
+
+        /* Filter Tabs */
+        .tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .tab-btn { padding: 10px 20px; border: 2px solid #1b4332; background: #fff; color: #1b4332; font-weight: bold; border-radius: 25px; cursor: pointer; transition: 0.3s; }
+        .tab-btn.active, .tab-btn:hover { background: #1b4332; color: #fff; }
+
+        /* Product Grid */
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between; }
+        .badge { background: #d8f3dc; color: #1b4332; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; display: inline-block; margin-bottom: 10px; width: fit-content; }
+        .badge-bio { background: #ffe8d6; color: #9c6644; }
+        .card h3 { font-size: 20px; color: #1b4332; margin-bottom: 8px; }
+        .card p { font-size: 14px; color: #666; margin-bottom: 15px; }
+        .specs { font-size: 13px; background: #f8f9fa; padding: 10px; border-radius: 5px; margin-bottom: 15px; border-left: 3px solid #2d6a4f; }
+        .btn-quote { display: block; text-align: center; background: #25D366; color: #fff; padding: 10px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .btn-quote:hover { background: #128C7E; }
+
+        /* Inquiry Form */
+        .inquiry-box { background: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); max-width: 700px; margin: 50px auto; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; color: #1b4332; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px; }
+        .btn-submit { width: 100%; background: #1b4332; color: #fff; border: none; padding: 14px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover { background: #2d6a4f; }
+
+        /* Footer */
+        footer { background: #143628; color: #d8f3dc; text-align: center; padding: 30px 20px; margin-top: 50px; }
+        footer a { color: #ffb703; text-decoration: none; }
+
+        @media (max-width: 768px) { 
+            .hero { background: linear-gradient(rgba(15, 45, 32, 0.78), rgba(15, 45, 32, 0.85)), url('hero-bg.png') center/cover no-repeat; padding: 70px 20px; min-height: 400px; }
+            .hero-content { text-align: center; margin: 0 auto; }
+            .hero h1 { font-size: 26px; } 
+            header { flex-direction: column; gap: 10px; } 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SARA <span>GLOBAL TRADER</span></div>
+        <nav>
+            <a href="#biomass">Biomass Sector</a>
+            <a href="#agro">Agro & Herbal</a>
+            <a href="#inquiry">Bulk Inquiry</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Trusted Global Trader of Biomass Fuel & Agro Commodities</h1>
+            <p>Direct sourcing from Rajasthan's finest farms and manufacturing hubs. Supplying high-calorific Biomass Pellets, 90mm Briquettes, Aloe Vera, Guar Gum, and Pulses across India & Worldwide.</p>
+            <a href="#inquiry" class="btn-main">Request Bulk Quotation</a>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-item">✔ Bulk Supply (5 Ton to Full Truck/Container)</div>
+        <div class="trust-item">✔ GST & Export Ready</div>
+        <div class="trust-item">✔ Direct Farm & Mill Sourcing</div>
+        <div class="trust-item">✔ Pan-India & Global Delivery</div>
+    </div>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Product Categories</h2>
+            <p>Select a category below to explore our industrial biomass fuels and natural agricultural products</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="filterProducts('all', this)">All Products</button>
+            <button class="tab-btn" onclick="filterProducts('biomass', this)">Biomass Sector</button>
+            <button class="tab-btn" onclick="filterProducts('aloe', this)">Aloe Vera & Herbs</button>
+            <button class="tab-btn" onclick="filterProducts('agro', this)">Grains, Pulses & Oil Cake</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            
+            <div class="card biomass" id="biomass">
+                <img src="https://unsplash.com" alt="Biomass Pellets">
+                <div class="card-body">
+                    <div>
+                        <span class="badge badge-bio">Biomass Fuel</span>
+                        <h3>Biomass Pellets (6mm / 8mm)</h3>
+                        <p>High-density agro-waste and sawdust pellets for industrial boilers and power plants.</p>
+                        <div class="specs"><strong>Specs:</strong> GCV 3800-4200 kcal/kg | Moisture &lt;10% | MOQ: 5 Metric Tons</div>
+                    </div>
+                    <a href="https://wa.me." class="btn-quote" target="_blank">Get Bulk Quote on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card biomass">
+                <img src="https://unsplash.com" alt="90mm Biomass Briquettes">
+                <div class="card-body">
+                    <div>
+                        <span class="badge badge-bio">Biomass Fuel</span>
+                        <h3>90mm Biomass Briquettes (White Coal)</h3>
+                        <p>Eco-friendly 90mm cylindrical briquettes made from mustard husk, groundnut shell & sawdust.</p>
+                        <div class="specs"><strong>Specs:</strong> Diameter: 90mm | Low Ash | High Burning Efficiency | MOQ: 10 Tons</div>
+                    </div>
+                    <a href="https://wa.me." class="btn-quote" target="_blank">Get Bulk Quote on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card biomass">
+                <img src="https://unsplash.com" alt="Mustard Husk">
+                <div class="card-body">
+                    <div>
+                        <span class="badge badge-bio">Raw Biomass</span>
+                        <h3>Mustard Husk & Agro Waste</h3>
+                        <p>Clean, dry mustard husk, groundnut shells, and crop residue for pellet plants & brick kilns.</p>
