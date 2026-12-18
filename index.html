@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sara Global Trader | Biomass, Rajasthan Seeds &amp; Sugar Trading</title>
+  <meta
+    name="description"
+    content="Sara Global Trader — Dedicated trader (non-manufacturer) in Rajasthan, India supplying biomass pellets, 90 mm briquettes, Rajasthan seeds, and bulk sugar for India-to-India and export orders."
+  />
+  <style>
+    :root {
+      --green: #14532d;
+      --green-dark: #0c351c;
+      --green-soft: #ecfdf3;
+      --brown: #6c4323;
+      --gold: #d99b26;
+      --gold-soft: #fef6e4;
+      --text: #1c2420;
+      --muted: #4b5a52;
+      --bg: #f8faf8;
+      --card: #ffffff;
+      --border: #dce5de;
+      --radius: 14px;
+      --shadow: 0 10px 28px rgba(12, 53, 28, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-tag {
+      font-size: 0.78rem;
+      color: var(--brown);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--green-dark);
+    }
+
+    .btn-whatsapp {
+      background: #15803d;
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--green-dark);
+      border-color: var(--green);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0 56px;
+      background: linear-gradient(135deg, #eef7f0 0%, #fef9ee 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--brown);
+      border: 1px solid #f0d08b;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      line-height: 1.18;
+      color: var(--green-dark);
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.03rem;
+      margin-bottom: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .hero-note {
+      font-size: 0.86rem;
+      color: var(--brown);
+      font-weight: 600;
+    }
+
+    .hero-art-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .hero-art-card svg,
+    .hero-art-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .hero-caption {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    /* Sections */
+    section {
+      padding: 54px 0;
+    }
+
+    .section-alt {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+      max-width: 760px;
+    }
+
+    .section-kicker {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brown);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+      color: var(--green-dark);
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 4px 14px rgba(12, 53, 28, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .card.featured {
+      border: 2px solid var(--gold);
+      background: #fffdf8;
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+
+    .card.featured .card-tag {
+      background: var(--gold-soft);
+      color: var(--brown);
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .specs {
+      list-style: none;
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .specs li {
+      padding: 3px 0;
+      border-bottom: 1px dashed #e6ede8;
+    }
+
+    .specs li:last-child {
+      border-bottom: none;
+    }
+
+    /* Spec Table */
+    .table-wrap {
+      margin-top: 26px;
+      overflow-x: auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.91rem;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--green-dark);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .note {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Contact & Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+    }
+
+    .contact-box,
+    .form-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #e6ede8;
+    }
+
+    .contact-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brown);
+      text-transform: uppercase;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      word-break: break-word;
+    }
+
+    .form-row {
+      margin-bottom: 13px;
+    }
+
+    .form-row label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 4px;
+    }
+
+    .form-row input,
+    .form-row select,
+    .form-row textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c6d4ca;
+      border-radius: 9px;
+      font-size: 0.94rem;
+      font-family: inherit;
+      color: var(--text);
+      background: #fcfdfc;
+    }
+
+    .form-row textarea {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--green-dark);
+      color: #e6f2ea;
+      padding: 32px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: #15803d;
+      color: #ffffff;
+      font-weight: 700;
+      padding: 12px 16px;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      z-index: 60;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 840px) {
+      .hero-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-name">Sara Global Trader</span>
+        <span class="brand-tag">Dedicated Trader • India &amp; Export</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#biomass">Biomass</a>
+        <a href="#seeds">Rajasthan Seeds</a>
+        <a href="#sugar">Sugar Surface</a>
+        <a href="#about">About Trader</a>
+        <a href="#contact">Contact</a>
+      </nav>
